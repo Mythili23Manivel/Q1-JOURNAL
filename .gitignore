@@ -1,0 +1,19 @@
+# Raw datasets, archive bundles, and legacy submission draft
+/drug_reviews_with_sentiment.csv
+/ANML_DeBERTa_H100_Bundle.zip
+/ANML-DeBERTa Manuscript.docx
+
+# Root execution scratch logs and transient status files
+/*.log
+/today_status.json
+/webmd_audit.json
+/webmd_status.json
+
+# Temporary Office/Python/OS artifacts
+~$*
+*.tmp
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

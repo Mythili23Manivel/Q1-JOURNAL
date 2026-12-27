@@ -1,0 +1,6 @@
+[START] BERT_seed42 model=bert-base-uncased prec=BF16 lr=5e-06/5e-06 cw=None ls=0.0
+[BERT_seed42] Epoch 1/4 | loss=0.5403 | val_acc=80.82% | val_macro_f1=70.16%
+[BERT_seed42] Epoch 2/4 | loss=0.4481 | val_acc=80.76% | val_macro_f1=70.11%
+[BERT_seed42] Epoch 3/4 | loss=0.3931 | val_acc=80.94% | val_macro_f1=71.03%
+[BERT_seed42] Epoch 4/4 | loss=0.3490 | val_acc=81.08% | val_macro_f1=70.35%
+[DONE] BERT_seed42 | best_ep=3 | test_acc=81.12% | test_macro_f1=71.03% | time=30.7m

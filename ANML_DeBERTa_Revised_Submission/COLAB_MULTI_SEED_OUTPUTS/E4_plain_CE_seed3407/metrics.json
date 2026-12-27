@@ -1,0 +1,122 @@
+{
+  "variant": "E4_plain_CE",
+  "seed": 3407,
+  "split_seed": 42,
+  "selected_layers": [
+    8,
+    10,
+    12
+  ],
+  "precision": "BF16",
+  "batch_size": 8,
+  "dynamic_padding": true,
+  "best_epoch": 4,
+  "best_val_macro_f1": 74.73115672639565,
+  "layer_weights": [
+    0.3338386118412018,
+    0.3387353718280792,
+    0.327426016330719
+  ],
+  "params": {
+    "total": 188863498,
+    "encoder": 183831552,
+    "head": 5031946
+  },
+  "train_seconds": 3158.2109882831573,
+  "test_infer_seconds": 30.442981243133545,
+  "device": "NVIDIA A100-PCIE-40GB",
+  "software": {
+    "python": "3.12.12",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "transformers": "4.48.3",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sentencepiece": "0.2.3"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.47566234767635035,
+      "val_accuracy": 81.7848002670524,
+      "val_macro_f1": 71.411947223784,
+      "val_weighted_f1": 81.21329895850322
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4107490547624086,
+      "val_accuracy": 83.32035161900522,
+      "val_macro_f1": 73.20724428686015,
+      "val_weighted_f1": 82.54591859386507
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.37896320840975306,
+      "val_accuracy": 82.77511961722487,
+      "val_macro_f1": 73.88684224805947,
+      "val_weighted_f1": 82.68460660759376
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3524050716620259,
+      "val_accuracy": 83.44275063981307,
+      "val_macro_f1": 74.73115672639565,
+      "val_weighted_f1": 83.2331067939256
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 82.92085818570284,
+    "macro_precision": 73.90715020352155,
+    "macro_recall": 73.16765408898277,
+    "macro_f1": 73.47226067279665,
+    "weighted_precision": 82.24241957378182,
+    "weighted_recall": 82.92085818570284,
+    "weighted_f1": 82.54766198730628,
+    "macro_auc": 92.09532232495837,
+    "weighted_auc": 94.02494156796213,
+    "per_class": {
+      "Negative": {
+        "precision": 82.57042253521126,
+        "recall": 84.23132183908046,
+        "f1": 83.39260312944523,
+        "auc": 96.70597962351528,
+        "support": 5568,
+        "errors": 878
+      },
+      "Neutral": {
+        "precision": 48.875255623721884,
+        "recall": 43.15377670779416,
+        "f1": 45.836662937509985,
+        "auc": 84.26579063330142,
+        "support": 3323,
+        "errors": 1889
+      },
+      "Positive": {
+        "precision": 90.27577245163152,
+        "recall": 92.11786372007367,
+        "f1": 91.18751595143472,
+        "auc": 95.31419671805847,
+        "support": 13575,
+        "errors": 1070
+      }
+    },
+    "confusion_matrix": [
+      [
+        4690,
+        665,
+        213
+      ],
+      [
+        755,
+        1434,
+        1134
+      ],
+      [
+        235,
+        835,
+        12505
+      ]
+    ]
+  }
+}

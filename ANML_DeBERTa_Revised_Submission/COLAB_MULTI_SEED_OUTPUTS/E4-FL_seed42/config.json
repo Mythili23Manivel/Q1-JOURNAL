@@ -1,0 +1,40 @@
+{
+  "variant": "E4-FL",
+  "seed": 42,
+  "split_seed": 42,
+  "model_name": "microsoft/deberta-v3-base",
+  "selected_layers": [
+    8,
+    10,
+    12
+  ],
+  "batch_size": 8,
+  "max_length": 512,
+  "dynamic_padding": true,
+  "stage1_epochs": 3,
+  "stage2_epochs": 1,
+  "encoder_lr": 5e-06,
+  "head_lr": 1.5e-05,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "class_weights": [
+    0.97,
+    1.06,
+    0.95
+  ],
+  "label_smoothing": 0.01,
+  "amp_enabled": true,
+  "allow_tf32": false,
+  "precision": "BF16",
+  "selection_metric": "val_macro_f1",
+  "params": {
+    "total": 186642820,
+    "encoder": 183831552,
+    "head": 2811268
+  },
+  "split_sizes": {
+    "train": 80876,
+    "val": 8987,
+    "test": 22466
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "variant": "RoBERTa",
+  "seed": 3407,
+  "split_seed": 42,
+  "model_name": "roberta-base",
+  "selected_layers": [
+    8,
+    10,
+    12
+  ],
+  "batch_size": 8,
+  "max_length": 512,
+  "dynamic_padding": true,
+  "stage1_epochs": 3,
+  "stage2_epochs": 1,
+  "encoder_lr": 5e-06,
+  "head_lr": 5e-06,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "class_weights": null,
+  "label_smoothing": 0.0,
+  "amp_enabled": true,
+  "allow_tf32": false,
+  "precision": "BF16",
+  "selection_metric": "val_macro_f1",
+  "params": {
+    "total": 124647939,
+    "encoder": 124645632,
+    "head": 2307
+  },
+  "split_sizes": {
+    "train": 80876,
+    "val": 8987,
+    "test": 22466
+  },
+  "software": {
+    "python": "3.12.12",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "transformers": "4.48.3",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sentencepiece": "0.2.3"
+  },
+  "device": "NVIDIA A100-PCIE-40GB"
+}

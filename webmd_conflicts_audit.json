@@ -1,0 +1,31 @@
+{
+  "raw_rows": 362806,
+  "nonempty_text_rows": 320927,
+  "invalid_satisfaction_dropped": 3,
+  "valid_text_and_sat_rows": 320899,
+  "exact_unique_texts": 250148,
+  "exact_duplicate_unique_texts": 44618,
+  "exact_conflicting_satisfaction_unique_texts": 424,
+  "exact_conflicting_satisfaction_rows": 2709,
+  "exact_conflicting_3class_unique_texts": 314,
+  "exact_conflicting_3class_rows": 2283,
+  "alnum_unique_texts": 249153,
+  "alnum_duplicate_unique_texts": 44593,
+  "alnum_conflicting_satisfaction_unique_texts": 560,
+  "alnum_conflicting_satisfaction_rows": 3956,
+  "alnum_conflicting_3class_unique_texts": 423,
+  "alnum_conflicting_3class_rows": 3363,
+  "consistent_unique_before_drugs_overlap": 248593,
+  "drugs_com_overlap_removed": 210,
+  "final_clean_webmd_rows": 248383,
+  "final_class_counts": {
+    "Negative (0, sat 1-2)": 100341,
+    "Neutral (1, sat 3)": 32931,
+    "Positive (2, sat 4-5)": 115111
+  },
+  "final_class_pct": {
+    "Negative": 40.4,
+    "Neutral": 13.26,
+    "Positive": 46.34
+  }
+}

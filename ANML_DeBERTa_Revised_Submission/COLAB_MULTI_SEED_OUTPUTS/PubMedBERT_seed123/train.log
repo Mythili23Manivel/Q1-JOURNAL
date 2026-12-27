@@ -1,0 +1,6 @@
+[START] PubMedBERT_seed123 model=microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext prec=BF16 lr=5e-06/5e-06 cw=None ls=0.0
+[PubMedBERT_seed123] Epoch 1/4 | loss=0.5557 | val_acc=80.02% | val_macro_f1=66.57%
+[PubMedBERT_seed123] Epoch 2/4 | loss=0.4649 | val_acc=81.51% | val_macro_f1=70.59%
+[PubMedBERT_seed123] Epoch 3/4 | loss=0.4242 | val_acc=81.47% | val_macro_f1=70.72%
+[PubMedBERT_seed123] Epoch 4/4 | loss=0.3873 | val_acc=80.91% | val_macro_f1=71.59%
+[DONE] PubMedBERT_seed123 | best_ep=4 | test_acc=80.61% | test_macro_f1=71.09% | time=39.1m

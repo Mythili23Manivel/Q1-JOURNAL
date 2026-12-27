@@ -1,0 +1,6 @@
+[START] E4_plain_CE_seed2024 model=microsoft/deberta-v3-base prec=BF16 lr=5e-06/1.5e-05 cw=None ls=0.0
+[E4_plain_CE_seed2024] Epoch 1/4 | loss=0.4740 | val_acc=82.99% | val_macro_f1=74.11%
+[E4_plain_CE_seed2024] Epoch 2/4 | loss=0.4153 | val_acc=83.52% | val_macro_f1=72.66%
+[E4_plain_CE_seed2024] Epoch 3/4 | loss=0.3797 | val_acc=83.30% | val_macro_f1=73.63%
+[E4_plain_CE_seed2024] Epoch 4/4 | loss=0.3529 | val_acc=82.89% | val_macro_f1=75.28%
+[DONE] E4_plain_CE_seed2024 | best_ep=4 | test_acc=82.60% | test_macro_f1=74.56% | time=52.3m

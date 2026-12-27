@@ -1,0 +1,6 @@
+[START] ScalarMix_seed123 model=microsoft/deberta-v3-base prec=BF16 lr=5e-06/1.5e-05 cw=None ls=0.0
+[ScalarMix_seed123] Epoch 1/4 | loss=0.5151 | val_acc=82.11% | val_macro_f1=71.75%
+[ScalarMix_seed123] Epoch 2/4 | loss=0.4265 | val_acc=82.93% | val_macro_f1=73.82%
+[ScalarMix_seed123] Epoch 3/4 | loss=0.3918 | val_acc=82.90% | val_macro_f1=73.84%
+[ScalarMix_seed123] Epoch 4/4 | loss=0.3613 | val_acc=82.33% | val_macro_f1=73.73%
+[DONE] ScalarMix_seed123 | best_ep=3 | test_acc=82.97% | test_macro_f1=73.61% | time=51.3m

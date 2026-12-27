@@ -1,0 +1,116 @@
+{
+  "variant": "E4",
+  "seed": 3407,
+  "split_seed": 42,
+  "selected_layers": [
+    8,
+    10,
+    12
+  ],
+  "precision": "BF16",
+  "batch_size": 8,
+  "dynamic_padding": true,
+  "best_epoch": 4,
+  "best_val_macro_f1": 74.60367918807428,
+  "layer_weights": [
+    0.3339550495147705,
+    0.33888551592826843,
+    0.32715940475463867
+  ],
+  "params": {
+    "total": 188863498,
+    "encoder": 183831552,
+    "head": 5031946
+  },
+  "train_seconds": 3291.519338130951,
+  "test_infer_seconds": 30.149497985839844,
+  "device": "NVIDIA A100-PCIE-40GB",
+  "software": {
+    "python": "3.12.12",
+    "torch": "2.14.1+cu130"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5061100623072019,
+      "val_accuracy": 81.66240124624457,
+      "val_macro_f1": 71.64014361357012,
+      "val_weighted_f1": 81.22843209932493
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.44251973245893517,
+      "val_accuracy": 83.50951374207189,
+      "val_macro_f1": 73.62045707406625,
+      "val_weighted_f1": 82.76112642791307
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4105039355110167,
+      "val_accuracy": 82.95315455658174,
+      "val_macro_f1": 74.26203244734327,
+      "val_weighted_f1": 82.91914410027034
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.38411885771668275,
+      "val_accuracy": 83.27584288416602,
+      "val_macro_f1": 74.60367918807428,
+      "val_weighted_f1": 83.11092154808773
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 82.6671414582035,
+    "macro_precision": 73.65354082437005,
+    "macro_recall": 73.09252857828915,
+    "macro_f1": 73.3407965687205,
+    "weighted_precision": 82.16355006785673,
+    "weighted_recall": 82.6671414582035,
+    "weighted_f1": 82.39815704439198,
+    "macro_auc": 91.96918217443513,
+    "weighted_auc": 93.92716024935858,
+    "per_class": {
+      "Negative": {
+        "precision": 82.50133238585894,
+        "recall": 83.40517241379311,
+        "f1": 82.95079039028312,
+        "auc": 96.64249813876498,
+        "support": 5568,
+        "errors": 924
+      },
+      "Neutral": {
+        "precision": 48.0946123521682,
+        "recall": 44.05657538368944,
+        "f1": 45.98712109313649,
+        "auc": 84.02856801547892,
+        "support": 3323,
+        "errors": 1859
+      },
+      "Positive": {
+        "precision": 90.364677735083,
+        "recall": 91.8158379373849,
+        "f1": 91.0844782227419,
+        "auc": 95.23648036906152,
+        "support": 13575,
+        "errors": 1111
+      }
+    },
+    "confusion_matrix": [
+      [
+        4644,
+        704,
+        220
+      ],
+      [
+        750,
+        1464,
+        1109
+      ],
+      [
+        235,
+        876,
+        12464
+      ]
+    ]
+  }
+}

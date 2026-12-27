@@ -1,0 +1,6 @@
+[START] BERT_seed2024 model=bert-base-uncased prec=BF16 lr=5e-06/5e-06 cw=None ls=0.0
+[BERT_seed2024] Epoch 1/4 | loss=0.5420 | val_acc=80.45% | val_macro_f1=70.13%
+[BERT_seed2024] Epoch 2/4 | loss=0.4474 | val_acc=81.28% | val_macro_f1=69.39%
+[BERT_seed2024] Epoch 3/4 | loss=0.3945 | val_acc=81.32% | val_macro_f1=69.97%
+[BERT_seed2024] Epoch 4/4 | loss=0.3469 | val_acc=80.44% | val_macro_f1=70.87%
+[DONE] BERT_seed2024 | best_ep=4 | test_acc=80.74% | test_macro_f1=70.91% | time=30.7m

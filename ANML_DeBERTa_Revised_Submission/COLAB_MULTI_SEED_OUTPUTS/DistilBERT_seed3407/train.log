@@ -1,0 +1,6 @@
+[START] DistilBERT_seed3407 model=distilbert-base-uncased prec=BF16 lr=5e-06/5e-06 cw=None ls=0.0
+[DistilBERT_seed3407] Epoch 1/4 | loss=0.5728 | val_acc=79.09% | val_macro_f1=66.50%
+[DistilBERT_seed3407] Epoch 2/4 | loss=0.4742 | val_acc=80.86% | val_macro_f1=69.59%
+[DistilBERT_seed3407] Epoch 3/4 | loss=0.4233 | val_acc=79.83% | val_macro_f1=69.67%
+[DistilBERT_seed3407] Epoch 4/4 | loss=0.3803 | val_acc=80.64% | val_macro_f1=70.86%
+[DONE] DistilBERT_seed3407 | best_ep=4 | test_acc=80.12% | test_macro_f1=69.62% | time=23.4m

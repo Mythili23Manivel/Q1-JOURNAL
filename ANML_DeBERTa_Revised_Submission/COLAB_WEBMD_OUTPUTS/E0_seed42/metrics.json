@@ -1,0 +1,63 @@
+{
+  "dataset": "WebMD-Drug-Reviews-Dataset (OpenML 43683, CC0)",
+  "n_samples": 248383,
+  "variant": "E0",
+  "seed": 42,
+  "precision": "BF16",
+  "batch_size": 32,
+  "infer_seconds": 471.07,
+  "webmd_metrics": {
+    "accuracy": 76.44122182274954,
+    "macro_precision": 70.12997096028334,
+    "macro_recall": 71.46542580389155,
+    "macro_f1": 69.73182974917708,
+    "weighted_precision": 81.06949483206374,
+    "weighted_recall": 76.44122182274954,
+    "weighted_f1": 78.17789455510726,
+    "macro_auc": 89.70459990446032,
+    "weighted_auc": 92.535152776396,
+    "per_class": {
+      "Negative": {
+        "precision": 87.88289070184574,
+        "recall": 75.6859110433422,
+        "f1": 81.32964938208144,
+        "auc": 94.3870938810643,
+        "support": 100341,
+        "errors": 24397
+      },
+      "Neutral": {
+        "precision": 33.875378815877006,
+        "recall": 55.66791169414837,
+        "f1": 42.11977437476306,
+        "auc": 80.30788963402419,
+        "support": 32931,
+        "errors": 14599
+      },
+      "Positive": {
+        "precision": 88.63164336312724,
+        "recall": 83.04245467418406,
+        "f1": 85.74606549068679,
+        "auc": 94.41881619829246,
+        "support": 115111,
+        "errors": 19520
+      }
+    },
+    "confusion_matrix": [
+      [
+        75944,
+        20180,
+        4217
+      ],
+      [
+        6555,
+        18332,
+        8044
+      ],
+      [
+        3916,
+        15604,
+        95591
+      ]
+    ]
+  }
+}

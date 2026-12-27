@@ -1,0 +1,6 @@
+[START] RoBERTa_seed123 model=roberta-base prec=BF16 lr=5e-06/5e-06 cw=None ls=0.0
+[RoBERTa_seed123] Epoch 1/4 | loss=0.5153 | val_acc=81.83% | val_macro_f1=71.66%
+[RoBERTa_seed123] Epoch 2/4 | loss=0.4386 | val_acc=82.22% | val_macro_f1=72.02%
+[RoBERTa_seed123] Epoch 3/4 | loss=0.4068 | val_acc=82.07% | val_macro_f1=72.09%
+[RoBERTa_seed123] Epoch 4/4 | loss=0.3716 | val_acc=82.25% | val_macro_f1=73.61%
+[DONE] RoBERTa_seed123 | best_ep=4 | test_acc=82.01% | test_macro_f1=72.80% | time=31.4m
